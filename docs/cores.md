@@ -3,7 +3,7 @@
 
 # Supported Cores
 
-MiSTer-DB9 ships DB9 / DB15 / Saturn controller support across **280 cores**, each kept in sync with its MiSTer-devel upstream by automated CI/CD. Every core below has its own fork repo; the build is distributed through the [ENCC distribution database](https://github.com/MiSTer-DB9/Distribution_MiSTer).
+MiSTer-DB9 ships DB9 / DB15 / Saturn controller support across **284 cores**, each kept in sync with its MiSTer-devel upstream by automated CI/CD. Every core below has its own fork repo; the build is distributed through the [ENCC distribution database](https://github.com/MiSTer-DB9/Distribution_MiSTer).
 
 Every core supports the DB9MD and DB15 `UserIO Joystick` adapters, plus the key-gated **Saturn** adapter (`sys/joydb9saturn.v`), unlocked at runtime by `db9pro.key`.
 
@@ -109,6 +109,7 @@ Every core supports the DB9MD and DB15 `UserIO Joystick` adapters, plus the key-
 | Arcade-Pooyan | [MiSTer-DB9/Arcade-Pooyan_MiSTer](https://github.com/MiSTer-DB9/Arcade-Pooyan_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Pooyan_MiSTer) |
 | Arcade-Popeye | [MiSTer-DB9/Arcade-Popeye_MiSTer](https://github.com/MiSTer-DB9/Arcade-Popeye_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Popeye_MiSTer) |
 | Arcade-PrimalRage | [MiSTer-DB9/Arcade-PrimalRage_MiSTer](https://github.com/MiSTer-DB9/Arcade-PrimalRage_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-PrimalRage_MiSTer) |
+| Arcade-Psikyo | [MiSTer-DB9/Arcade-Psikyo_MiSTer](https://github.com/MiSTer-DB9/Arcade-Psikyo_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Psikyo_MiSTer) |
 | Arcade-Psychic5 | [MiSTer-DB9/Arcade-Psychic5_MiSTer](https://github.com/MiSTer-DB9/Arcade-Psychic5_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Psychic5_MiSTer) |
 | Arcade-QBert | [MiSTer-DB9/Arcade-QBert_MiSTer](https://github.com/MiSTer-DB9/Arcade-QBert_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-QBert_MiSTer) |
 | Arcade-RallyX | [MiSTer-DB9/Arcade-RallyX_MiSTer](https://github.com/MiSTer-DB9/Arcade-RallyX_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-RallyX_MiSTer) |
@@ -140,6 +141,9 @@ Every core supports the DB9MD and DB15 `UserIO Joystick` adapters, plus the key-
 | Arcade-Tecmo | [MiSTer-DB9/Arcade-Tecmo_MiSTer](https://github.com/MiSTer-DB9/Arcade-Tecmo_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Tecmo_MiSTer) |
 | Arcade-TimePilot | [MiSTer-DB9/Arcade-TimePilot_MiSTer](https://github.com/MiSTer-DB9/Arcade-TimePilot_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-TimePilot_MiSTer) |
 | Arcade-TimePilot84 | [MiSTer-DB9/Arcade-TimePilot84_MISTer](https://github.com/MiSTer-DB9/Arcade-TimePilot84_MISTer) | [upstream](https://github.com/MiSTer-devel/Arcade-TimePilot84_MISTer) |
+| Arcade-Toaplan1 | [MiSTer-DB9/Arcade-Toaplan1_MiSTer](https://github.com/MiSTer-DB9/Arcade-Toaplan1_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Toaplan1_MiSTer) |
+| Arcade-Toaplan2 | [MiSTer-DB9/Arcade-Toaplan2_MiSTer](https://github.com/MiSTer-DB9/Arcade-Toaplan2_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Toaplan2_MiSTer) |
+| Arcade-ToaplanV25 | [MiSTer-DB9/Arcade-ToaplanV25_MiSTer](https://github.com/MiSTer-DB9/Arcade-ToaplanV25_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-ToaplanV25_MiSTer) |
 | Arcade-Toobin | [MiSTer-DB9/Arcade-Toobin_MiSTer](https://github.com/MiSTer-DB9/Arcade-Toobin_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-Toobin_MiSTer) |
 | Arcade-TraverseUSA | [MiSTer-DB9/Arcade-TraverseUSA_MiSTer](https://github.com/MiSTer-DB9/Arcade-TraverseUSA_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-TraverseUSA_MiSTer) |
 | Arcade-TropicalAngel | [MiSTer-DB9/Arcade-TropicalAngel_MiSTer](https://github.com/MiSTer-DB9/Arcade-TropicalAngel_MiSTer) | [upstream](https://github.com/MiSTer-devel/Arcade-TropicalAngel_MiSTer) |
